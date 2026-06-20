@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="mostrarVideo()">Mostrar video</button>
+
+<video id="video" width="450" controls style="display:none;">
+    <source src="VIDEO/video01.mp4" type="video/mp4">
+</video>
+
+<script>
+function mostrarVideo() {
+    let video = document.getElementById("video");
+    video.style.display = "block";
+    video.play();
+}
+</script>
+
+</body>
+</html>

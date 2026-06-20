@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Nuestra Historia ❤️</title>
+
+```
+<link rel="stylesheet" href="ESTILOS/estilo.css">
+```
+
+</head>
+
+<body>
+
+```
+<header class="portada">
+
+    <img src="IMAGEN/imagen01.jpeg" alt="Portada">
+
+    <div class="texto-portada">
+
+        <h1>❤️ NUESTRA HISTORIA ❤️</h1>
+
+        <p>
+            Cada recuerdo contigo es un tesoro que guardaré por siempre.
+        </p>
+
+        <a href="#menu" class="btn-ingresar">
+            Entrar 💖
+        </a>
+
+    </div>
+
+</header>
+
+<nav id="menu" class="menu">
+
+    <button class="boton"
+    onclick="mostrarJuego('IMAGEN/imagen01.jpeg')">
+        🌅 Nuestro Atardecer
+    </button>
+
+    <button class="boton"
+    onclick="mostrarJuego('IMAGEN/imagen02.jpeg')">
+        😊 Nuestra Sonrisa
+    </button>
+
+    <button class="boton"
+    onclick="mostrarJuego('IMAGEN/imagen03.jpeg')">
+        🎸 Nuestra Aventura
+    </button>
+
+    <button class="boton"
+    onclick="mostrarJuego('IMAGEN/imagen04.jpeg')">
+        😷 Juntos Siempre
+    </button>
+
+    <button class="boton"
+    onclick="mostrarJuego('IMAGEN/imagen05.jpeg')">
+        🏆 Mi Mejor Victoria
+    </button>
+
+    <button class="boton"
+    onclick="mostrarVideo()">
+        🎥 Nuestro Primer Encuentro
+    </button>
+
+</nav>
+
+<div id="juego" class="juego">
+
+   <h2>🐧 Ayuda al Pingüino</h2>
+
+    <p>
+    Ayuda al pingüino a viajar de Lima a Cajamarca ❤️
+    </p>
+
+    <div id="ruta">
+
+
+<span class="ciudad">🌆 Lima</span>
+
+<div id="camino">
+
+    <img id="pinguino"
+    src="IMAGEN/pinguino.png"
+    alt="Pingüino"
+    onclick="contarClick()">
+
+</div>
+
+<span class="ciudad">🏔️ Cajamarca ❤️</span>
+```
+
+</div>
+
+<p id="contador">
+    Viaje: 0 / 5
+</p>
+
+    <img id="pinguino"
+    src="IMAGEN/pinguino.png"
+    alt="Pingüino"
+    onclick="contarClick()">
+
+    <p id="contador">
+        Clics: 0 / 3
+    </p>
+
+</div>
+
+<div class="resultado">
+
+    <img id="imagenFinal" alt="Recuerdo">
+
+</div>
+
+<section id="seccionVideo" class="video" style="display:none;">
+
+    <h2>🎥 Nuestro Primer Encuentro</h2>
+
+    <video controls>
+
+        <source src="VIDEO/video01.mp4"
+        type="video/mp4">
+
+    </video>
+
+</section>
+
+<script src="JS/juegos.js"></script>
+```
+
+</body>
+</html>
